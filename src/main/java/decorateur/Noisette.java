@@ -1,4 +1,4 @@
-package deorateur;
+package decorateur;
 
 import composants.Boisson;
 

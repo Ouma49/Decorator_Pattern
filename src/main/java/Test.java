@@ -1,8 +1,8 @@
 import composants.Boisson;
 import composants.Deca;
 import composants.Sumatra;
-import deorateur.Caramel;
-import deorateur.Chocolat;
+import decorateur.Caramel;
+import decorateur.Chocolat;
 
 public class Test {
     public static void main(String[] args) {

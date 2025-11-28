@@ -1,4 +1,4 @@
-package deorateur;
+package decorateur;
 
 import composants.Boisson;
 
@@ -9,4 +9,7 @@ public abstract class Decorateur extends Boisson {
     public Decorateur(Boisson boisson){
         this.boisson = boisson;
     }
+
+    @Override
+    public abstract String getDescription();
 }
